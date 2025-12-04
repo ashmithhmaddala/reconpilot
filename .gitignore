@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Project Specific
+results.json
+report.html
+*.log
+nuclei.exe
+nuclei
+nuclei-templates/
+geckodriver.log
+ghostdriver.log
+
+# OS
+.DS_Store
+Thumbs.db

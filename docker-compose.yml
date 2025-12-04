@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  reconpilot:
+    build: .
+    volumes:
+      - ./results:/app/results
+      - ./scope.yml:/app/scope.yml
+    command: scan example.com --config scope.yml --active

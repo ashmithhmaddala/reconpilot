@@ -1,0 +1,13 @@
+target: example.com
+in_scope:
+  - example.com
+  - "*.example.com"
+out_of_scope:
+  - dev.example.com
+credentials: null
+api_keys:
+  shodan: "..."
+options:
+  active: true
+  nuclei_templates: true
+  max_concurrency: 50
